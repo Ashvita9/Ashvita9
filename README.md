@@ -1,9 +1,3 @@
-<style>
-* {
-  font-family: 'Times New Roman', Times, serif !important;
-}
-</style>
-
 <div align="center" style="font-family: 'Times New Roman', Times, serif;">
 
 ![Ashvita Koli Header](./header%20image.png)
